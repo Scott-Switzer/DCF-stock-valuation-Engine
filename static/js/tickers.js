@@ -249,10 +249,6 @@ const TICKER_DATA = [
     "n": "Arch Capital Group Ltd. - Common Stock"
   },
   {
-    "s": "ACH",
-    "n": "Accendra Health, Inc. Common Stock"
-  },
-  {
     "s": "ACHC",
     "n": "Acadia Healthcare Company, Inc. - Common Stock"
   },
@@ -1297,10 +1293,6 @@ const TICKER_DATA = [
     "n": "Amplitech Group, Inc. - Common Stock"
   },
   {
-    "s": "AMPGZ",
-    "n": "Amplitech Group, Inc. - Series B Right"
-  },
-  {
     "s": "AMPH",
     "n": "Amphastar Pharmaceuticals, Inc. - Common Stock"
   },
@@ -1467,6 +1459,10 @@ const TICKER_DATA = [
   {
     "s": "ANRO",
     "n": "Alto Neuroscience, Inc. Common Stock"
+  },
+  {
+    "s": "ANT",
+    "n": "Anthropic, PBC - Class A Common Stock"
   },
   {
     "s": "ANTA",
@@ -3185,10 +3181,6 @@ const TICKER_DATA = [
     "n": "Buckle, Inc. (The) Common Stock"
   },
   {
-    "s": "BKH",
-    "n": "Black Hills Corporation Common Stock"
-  },
-  {
     "s": "BKHA",
     "n": "Black Hawk Acquisition Corporation - Class A Ordinary Shares"
   },
@@ -3681,8 +3673,16 @@ const TICKER_DATA = [
     "n": "Dutch Bros Inc. Class A Common Stock"
   },
   {
+    "s": "BRRK",
+    "n": "Bluerock Acquisition Corp. II - Class A Ordinary Shares"
+  },
+  {
     "s": "BRRKU",
     "n": "Bluerock Acquisition Corp. II - Units"
+  },
+  {
+    "s": "BRRKW",
+    "n": "Bluerock Acquisition Corp. II - Warrants"
   },
   {
     "s": "BRSL",
@@ -6237,6 +6237,10 @@ const TICKER_DATA = [
     "n": "Citizens Community Bancorp, Inc. - Common Stock"
   },
   {
+    "s": "CZZL",
+    "n": "Cizzle Brands Corporation - Common Stock"
+  },
+  {
     "s": "D",
     "n": "Dominion Energy, Inc. Common Stock"
   },
@@ -7009,10 +7013,6 @@ const TICKER_DATA = [
     "n": "DaVita Inc. Common Stock"
   },
   {
-    "s": "DVLT",
-    "n": "Datavault AI Inc. - Common Stock"
-  },
-  {
     "s": "DVN",
     "n": "Devon Energy Corporation Common Stock"
   },
@@ -7599,6 +7599,10 @@ const TICKER_DATA = [
   {
     "s": "ENVX",
     "n": "Enovix Corporation - Common Stock"
+  },
+  {
+    "s": "ENVXW",
+    "n": "Enovix Corporation - Warrants"
   },
   {
     "s": "EOCN",
@@ -8233,6 +8237,18 @@ const TICKER_DATA = [
     "n": "Fidelity D & D Bancorp, Inc. - Common Stock"
   },
   {
+    "s": "FDGX",
+    "n": "First Digital Acquisition Corp Ltd. - Class A Ordinary Shares"
+  },
+  {
+    "s": "FDGXU",
+    "n": "First Digital Acquisition Corp Ltd. - Units"
+  },
+  {
+    "s": "FDGXW",
+    "n": "First Digital Acquisition Corp Ltd. - Warrants"
+  },
+  {
     "s": "FDMM",
     "n": "Freedom Metals Acquisition Corp. - Class A Ordinary Shares"
   },
@@ -8625,6 +8641,10 @@ const TICKER_DATA = [
     "n": "First Mid Bancshares, Inc. - Common Stock"
   },
   {
+    "s": "FMBM",
+    "n": "F&M Bank Corp. Common Stock"
+  },
+  {
     "s": "FMC",
     "n": "FMC Corporation Common Stock"
   },
@@ -8714,7 +8734,7 @@ const TICKER_DATA = [
   },
   {
     "s": "FOFO",
-    "n": "Hang Feng Technology Innovation Co., Ltd. - Ordinary Shares"
+    "n": "Hang Feng Technology Innovation Co., Ltd. - Class A Ordinary Shares"
   },
   {
     "s": "FOIL",
@@ -9658,7 +9678,7 @@ const TICKER_DATA = [
   },
   {
     "s": "GM",
-    "n": "General Motors Company Common Stock"
+    "n": "General Motors Company - Common Stock"
   },
   {
     "s": "GMAB",
@@ -10139,6 +10159,10 @@ const TICKER_DATA = [
   {
     "s": "GUACW",
     "n": "Berto Acquisition Corp. II - Warrants"
+  },
+  {
+    "s": "GUER",
+    "n": "Guerrilla RF, Inc. - Common Stock"
   },
   {
     "s": "GUNN",
@@ -10997,6 +11021,10 @@ const TICKER_DATA = [
     "n": "Hyperfine, Inc.  - Class A Common Stock"
   },
   {
+    "s": "HZN",
+    "n": "Bright Horizon Energy Corporation Common Stock"
+  },
+  {
     "s": "HZO",
     "n": "MarineMax, Inc.  (FL) Common Stock"
   },
@@ -11079,10 +11107,6 @@ const TICKER_DATA = [
   {
     "s": "IBN",
     "n": "ICICI Bank Limited Common Stock"
-  },
-  {
-    "s": "IBO",
-    "n": "Impact BioMedical, Inc. Common Stock"
   },
   {
     "s": "IBOC",
@@ -11873,10 +11897,6 @@ const TICKER_DATA = [
     "n": "ITG, Inc. - Class A Common Stock"
   },
   {
-    "s": "ITGR",
-    "n": "Integer Holdings Corporation Common Stock"
-  },
-  {
     "s": "ITHA",
     "n": "ITHAX Acquisition Corp III - Class A Ordinary Shares"
   },
@@ -12605,18 +12625,6 @@ const TICKER_DATA = [
     "n": "Koss Corporation - Common Stock"
   },
   {
-    "s": "KOYN",
-    "n": "CSLM Digital Asset Acquisition Corp III - Class A Ordinary Shares"
-  },
-  {
-    "s": "KOYNU",
-    "n": "CSLM Digital Asset Acquisition Corp III - Units"
-  },
-  {
-    "s": "KOYNW",
-    "n": "CSLM Digital Asset Acquisition Corp III - Warrants"
-  },
-  {
     "s": "KPET",
     "n": "KPET Ultra Paceline Corporation Class A Ordinary Shares"
   },
@@ -12735,10 +12743,6 @@ const TICKER_DATA = [
   {
     "s": "KTCC",
     "n": "Key Tronic Corporation - Common Stock"
-  },
-  {
-    "s": "KTF",
-    "n": "DWS Municipal Income Trust"
   },
   {
     "s": "KTN",
@@ -13637,10 +13641,6 @@ const TICKER_DATA = [
     "n": "LiveWire Group, Inc. Common Stock"
   },
   {
-    "s": "LVWR-W",
-    "n": "LiveWire Group, Inc. Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share"
-  },
-  {
     "s": "LW",
     "n": "Lamb Weston Holdings, Inc. Common Stock "
   },
@@ -13675,10 +13675,6 @@ const TICKER_DATA = [
   {
     "s": "LXEO",
     "n": "Lexeo Therapeutics, Inc. - Common Stock"
-  },
-  {
-    "s": "LXFR",
-    "n": "Luxfer Holdings PLC Ordinary Shares"
   },
   {
     "s": "LXRX",
@@ -14123,10 +14119,6 @@ const TICKER_DATA = [
   {
     "s": "MEOH",
     "n": "Methanex Corporation - Common Stock"
-  },
-  {
-    "s": "MERC",
-    "n": "Mercer International Inc. - Common Stock"
   },
   {
     "s": "MESH",
@@ -14630,7 +14622,7 @@ const TICKER_DATA = [
   },
   {
     "s": "MOD",
-    "n": "Modine Manufacturing Company Common Stock"
+    "n": "Modexus Solutions, Inc. Common Stock"
   },
   {
     "s": "MODD",
@@ -16141,10 +16133,6 @@ const TICKER_DATA = [
     "n": "newcleo plc - Warrants"
   },
   {
-    "s": "NWE",
-    "n": "NorthWestern Energy Group, Inc.  - Common Stock"
-  },
-  {
     "s": "NWFL",
     "n": "Norwood Financial Corp. - Common Stock"
   },
@@ -16687,10 +16675,6 @@ const TICKER_DATA = [
   {
     "s": "OPAL",
     "n": "OPAL Fuels Inc. - Class A Common Stock"
-  },
-  {
-    "s": "OPAY",
-    "n": "OPay Limited American Depositary Shares, each representing ten Ordinary Shares"
   },
   {
     "s": "OPBK",
@@ -17305,10 +17289,6 @@ const TICKER_DATA = [
     "n": "Procore Technologies, Inc. Common Stock"
   },
   {
-    "s": "PCRX",
-    "n": "Pacira BioSciences, Inc. - Common Stock"
-  },
-  {
     "s": "PCSA",
     "n": "Processa Pharmaceuticals, Inc. - Common Stock"
   },
@@ -17689,10 +17669,6 @@ const TICKER_DATA = [
     "n": "Playboy, Inc. - Common Stock"
   },
   {
-    "s": "PLCE",
-    "n": "Children's Place, Inc. (The) - Common Stock"
-  },
-  {
     "s": "PLCI",
     "n": "Pelican Acquisition II Corporation - Ordinary Shares"
   },
@@ -17971,6 +17947,10 @@ const TICKER_DATA = [
   {
     "s": "POR",
     "n": "Portland General Electric Co Common Stock"
+  },
+  {
+    "s": "PORT",
+    "n": "Southport Acquisition Corp. II Class A Ordinary Shares"
   },
   {
     "s": "POST",
@@ -19885,10 +19865,6 @@ const TICKER_DATA = [
     "n": "SC II Acquisition Corp. - Units"
   },
   {
-    "s": "SCKT",
-    "n": "Socket Mobile, Inc. - Common Stock"
-  },
-  {
     "s": "SCL",
     "n": "Stepan Company Common Stock"
   },
@@ -20211,14 +20187,6 @@ const TICKER_DATA = [
   {
     "s": "SHEN",
     "n": "Shenandoah Telecommunications Co - Common Stock"
-  },
-  {
-    "s": "SHFS",
-    "n": "SHF Holdings, Inc. - Class A Common Stock"
-  },
-  {
-    "s": "SHFSW",
-    "n": "SHF Holdings, Inc. - Warrants"
   },
   {
     "s": "SHG",
@@ -20813,6 +20781,10 @@ const TICKER_DATA = [
     "n": "DNA X, Inc. - Common Stock"
   },
   {
+    "s": "SONN",
+    "n": "Southern Company (The) 2026 Series A Corporate Units"
+  },
+  {
     "s": "SONO",
     "n": "Sonos, Inc. - Common Stock"
   },
@@ -21131,10 +21103,6 @@ const TICKER_DATA = [
   {
     "s": "SST",
     "n": "System1, Inc. Class A Common Stock"
-  },
-  {
-    "s": "SSTI",
-    "n": "SoundThinking, Inc. - Common Stock"
   },
   {
     "s": "SSTK",
@@ -22777,6 +22745,10 @@ const TICKER_DATA = [
     "n": "TXO Partners, L.P. Common Units Representing Limited Partner Interests"
   },
   {
+    "s": "TXR",
+    "n": "Torex Resources Inc. Common Shares"
+  },
+  {
     "s": "TXRH",
     "n": "Texas Roadhouse, Inc. - Common Stock"
   },
@@ -23173,10 +23145,6 @@ const TICKER_DATA = [
     "n": "UTStarcom Holdings Corp - Ordinary Shares"
   },
   {
-    "s": "UTZ",
-    "n": "Utz Brands Inc Class A Common Stock "
-  },
-  {
     "s": "UUUU",
     "n": "Energy Fuels Inc Ordinary Shares (Canada)"
   },
@@ -23271,10 +23239,6 @@ const TICKER_DATA = [
   {
     "s": "VBIO",
     "n": "Valion Bio, Inc. - Common stock"
-  },
-  {
-    "s": "VBNK",
-    "n": "VersaBank - Common Shares"
   },
   {
     "s": "VC",
@@ -23695,6 +23659,10 @@ const TICKER_DATA = [
   {
     "s": "VRRM",
     "n": "Verra Mobility Corporation - Class A Common Stock"
+  },
+  {
+    "s": "VRSA",
+    "n": "Versa Bancorp - Common Stock"
   },
   {
     "s": "VRSK",
@@ -24995,6 +24963,10 @@ const TICKER_DATA = [
   {
     "s": "ZNTL",
     "n": "Zentalis Pharmaceuticals, Inc. - common stock"
+  },
+  {
+    "s": "ZOAR",
+    "n": "Zoar Limited Ordinary Shares"
   },
   {
     "s": "ZONE",
