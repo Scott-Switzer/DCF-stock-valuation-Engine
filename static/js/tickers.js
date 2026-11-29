@@ -2309,6 +2309,10 @@ const TICKER_DATA = [
     "n": "Avery Dennison Corporation Common Stock"
   },
   {
+    "s": "AVZO",
+    "n": "Avenzo Therapeutics, Inc. - Common Stock"
+  },
+  {
     "s": "AWI",
     "n": "Armstrong World Industries Inc Common Stock"
   },
@@ -2905,6 +2909,10 @@ const TICKER_DATA = [
     "n": "Bread Financial Holdings, Inc. Common Stock"
   },
   {
+    "s": "BFLR",
+    "n": "BlueFlare, Inc. - Common Stock"
+  },
+  {
     "s": "BFLY",
     "n": "Butterfly Network, Inc. Class A Common Stock"
   },
@@ -3113,8 +3121,8 @@ const TICKER_DATA = [
     "n": "Bioceres Crop Solutions Corp. - Ordinary Shares"
   },
   {
-    "s": "BIPC",
-    "n": "Brookfield Infrastructure Corporation Brookfield Infrastructure Corporation"
+    "s": "BIP",
+    "n": "Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares"
   },
   {
     "s": "BIPH",
@@ -3179,14 +3187,6 @@ const TICKER_DATA = [
   {
     "s": "BKE",
     "n": "Buckle, Inc. (The) Common Stock"
-  },
-  {
-    "s": "BKHA",
-    "n": "Black Hawk Acquisition Corporation - Class A Ordinary Shares"
-  },
-  {
-    "s": "BKHAU",
-    "n": "Black Hawk Acquisition Corporation - Units"
   },
   {
     "s": "BKKT",
@@ -3535,10 +3535,6 @@ const TICKER_DATA = [
   {
     "s": "BOTJ",
     "n": "Bank of the James Financial Group, Inc. - Common Stock"
-  },
-  {
-    "s": "BOW",
-    "n": "Bowhead Specialty Holdings Inc. Common Stock"
   },
   {
     "s": "BOX",
@@ -5109,6 +5105,10 @@ const TICKER_DATA = [
     "n": "Clorox Company (The) Common Stock"
   },
   {
+    "s": "CLYD",
+    "n": "Clywedog Therapeutics Holdings, Inc. - Common Stock"
+  },
+  {
     "s": "CLYM",
     "n": "Climb Bio, Inc. - Common Stock"
   },
@@ -6146,7 +6146,7 @@ const TICKER_DATA = [
   },
   {
     "s": "CWT",
-    "n": "California Water Service Group Common Stock"
+    "n": "Watermark Utilities Common Stock"
   },
   {
     "s": "CX",
@@ -7005,10 +7005,6 @@ const TICKER_DATA = [
     "n": "Duos Technologies Group, Inc. - Common Stock"
   },
   {
-    "s": "DV",
-    "n": "DoubleVerify Holdings, Inc. Common Stock"
-  },
-  {
     "s": "DVA",
     "n": "DaVita Inc. Common Stock"
   },
@@ -7111,10 +7107,6 @@ const TICKER_DATA = [
   {
     "s": "EBF",
     "n": "Ennis, Inc. Common Stock"
-  },
-  {
-    "s": "EBMT",
-    "n": "Eagle Bancorp Montana, Inc. - Common Stock"
   },
   {
     "s": "EBON",
@@ -7965,6 +7957,10 @@ const TICKER_DATA = [
     "n": "Evergy, Inc. - Common Stock"
   },
   {
+    "s": "EVRL",
+    "n": "Everli Global Holdings - Class A Ordinary Shares"
+  },
+  {
     "s": "EVTC",
     "n": "Evertec, Inc. Common Stock"
   },
@@ -8693,10 +8689,6 @@ const TICKER_DATA = [
     "n": "MicroSectors FANG  Index 2X Leveraged ETNs due January 8, 2038"
   },
   {
-    "s": "FNGR",
-    "n": "FingerMotion, Inc. - common stock"
-  },
-  {
     "s": "FNKO",
     "n": "Funko, Inc. - Class A Common Stock"
   },
@@ -9406,7 +9398,7 @@ const TICKER_DATA = [
   },
   {
     "s": "GFAI",
-    "n": "Guardforce AI Co., Limited - Ordinary Shares"
+    "n": "Guardforce AI Co., Limited - Class A Ordinary Shares"
   },
   {
     "s": "GFF",
@@ -9922,7 +9914,7 @@ const TICKER_DATA = [
   },
   {
     "s": "GRDX",
-    "n": "GridAI Technologies Corp.  - Common Stock"
+    "n": "GridAI Power Corp. - Common Stock"
   },
   {
     "s": "GRFS",
@@ -10393,10 +10385,6 @@ const TICKER_DATA = [
     "n": "Healthcare Services Group, Inc. - Common Stock"
   },
   {
-    "s": "HCTI",
-    "n": "Healthcare Triangle, Inc. - Common Stock"
-  },
-  {
     "s": "HCWB",
     "n": "HCW Biologics Inc. - Common Stock"
   },
@@ -10859,6 +10847,10 @@ const TICKER_DATA = [
   {
     "s": "HTO",
     "n": "H2O America  - Common Stock"
+  },
+  {
+    "s": "HTOEU",
+    "n": "H2O America  - Equity Units"
   },
   {
     "s": "HTOO",
@@ -11695,14 +11687,6 @@ const TICKER_DATA = [
   {
     "s": "IPDN",
     "n": "Professional Diversity Network, Inc. - Common Stock"
-  },
-  {
-    "s": "IPFX",
-    "n": "Inflection Point Acquisition Corp. VI - Class A Ordinary Shares"
-  },
-  {
-    "s": "IPFXU",
-    "n": "Inflection Point Acquisition Corp. VI - Units"
   },
   {
     "s": "IPGP",
@@ -13755,14 +13739,6 @@ const TICKER_DATA = [
   {
     "s": "MAC",
     "n": "Macerich Company (The) Common Stock"
-  },
-  {
-    "s": "MACI",
-    "n": "Melar Acquisition Corp. I - Class A Ordinary Shares"
-  },
-  {
-    "s": "MACIU",
-    "n": "Melar Acquisition Corp. I - Unit"
   },
   {
     "s": "MAGH",
@@ -16305,6 +16281,10 @@ const TICKER_DATA = [
     "n": "Origin Bancorp, Inc. Common Stock"
   },
   {
+    "s": "OBMT",
+    "n": "Opportunity Bancorp, Inc. - Common Stock"
+  },
+  {
     "s": "OBT",
     "n": "Orange County Bancorp, Inc. - Common Stock"
   },
@@ -17139,10 +17119,6 @@ const TICKER_DATA = [
   {
     "s": "PARR",
     "n": "Par Pacific Holdings, Inc.  Common Stock"
-  },
-  {
-    "s": "PASG",
-    "n": "Passage Bio, Inc. - Common Stock"
   },
   {
     "s": "PASW",
@@ -18509,6 +18485,10 @@ const TICKER_DATA = [
     "n": "Quantum-Si Incorporated - Class A Common Stock"
   },
   {
+    "s": "QSPC",
+    "n": "Quantum Space, Inc. Class A-1 Common Stock"
+  },
+  {
     "s": "QSR",
     "n": "Restaurant Brands International Inc. Common Shares"
   },
@@ -19125,10 +19105,6 @@ const TICKER_DATA = [
     "n": "RLX Technology Inc. American Depositary Shares, each representing the right to receive one (1) Class A ordinary share"
   },
   {
-    "s": "RLYB",
-    "n": "Rallybio Corporation - Common Stock"
-  },
-  {
     "s": "RM",
     "n": "Regional Management Corp. Common Stock"
   },
@@ -19183,6 +19159,10 @@ const TICKER_DATA = [
   {
     "s": "RMTI",
     "n": "Rockwell Medical, Inc. - Common Stock"
+  },
+  {
+    "s": "RMTX",
+    "n": "Remix Therapeutics, Inc. - Common Stock"
   },
   {
     "s": "RNA",
@@ -19627,10 +19607,6 @@ const TICKER_DATA = [
   {
     "s": "SAFT",
     "n": "Safety Insurance Group, Inc. - Common Stock"
-  },
-  {
-    "s": "SAFX",
-    "n": "XCF Global, Inc. - Class A Common Stock"
   },
   {
     "s": "SAGT",
@@ -20138,7 +20114,7 @@ const TICKER_DATA = [
   },
   {
     "s": "SGLY",
-    "n": "Singularity Future Technology Ltd. - Common Stock"
+    "n": "Compower Ltd. - Common Stock"
   },
   {
     "s": "SGML",
@@ -23325,6 +23301,10 @@ const TICKER_DATA = [
     "n": "Vertex, Inc. - Class A Common Stock"
   },
   {
+    "s": "VESI",
+    "n": "Vesicor Therapeutics Holdings, Inc. - Class A Ordinary Shares"
+  },
+  {
     "s": "VET",
     "n": "Vermilion Energy Inc. Common (Canada)"
   },
@@ -23783,10 +23763,6 @@ const TICKER_DATA = [
   {
     "s": "VUZI",
     "n": "Vuzix Corporation  - Common Stock"
-  },
-  {
-    "s": "VVOS",
-    "n": "Vivos Therapeutics, Inc. - Common Stock"
   },
   {
     "s": "VVR",
