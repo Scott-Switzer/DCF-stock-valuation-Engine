@@ -557,10 +557,6 @@ const TICKER_DATA = [
     "n": "Aeries Technology, Inc. - Class A Ordinary Share"
   },
   {
-    "s": "AES",
-    "n": "The AES Corporation Common Stock"
-  },
-  {
     "s": "AESI",
     "n": "Atlas Energy Solutions Inc. Common Stock"
   },
@@ -737,6 +733,10 @@ const TICKER_DATA = [
     "n": "Argan, Inc. Common Stock"
   },
   {
+    "s": "AGXI",
+    "n": "Ace Green Holdings, Inc. - Common stock"
+  },
+  {
     "s": "AGYS",
     "n": "Agilysys, Inc. - Common Stock"
   },
@@ -755,10 +755,6 @@ const TICKER_DATA = [
   {
     "s": "AHRT",
     "n": "AH Realty Trust, Inc. Common Stock"
-  },
-  {
-    "s": "AHT",
-    "n": "Ashford Hospitality Trust Inc Common Stock"
   },
   {
     "s": "AI",
@@ -2061,10 +2057,6 @@ const TICKER_DATA = [
     "n": "Atlanticus Holdings Corporation - Common Stock"
   },
   {
-    "s": "ATLCL",
-    "n": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026"
-  },
-  {
     "s": "ATLCZ",
     "n": "Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029"
   },
@@ -2559,10 +2551,6 @@ const TICKER_DATA = [
   {
     "s": "BBAI",
     "n": "BigBear.ai, Inc. Common Stock"
-  },
-  {
-    "s": "BBAI-W",
-    "n": "BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share"
   },
   {
     "s": "BBAR",
@@ -3410,7 +3398,7 @@ const TICKER_DATA = [
   },
   {
     "s": "BN",
-    "n": "Brookfield Corporation Class A Limited Voting Shares"
+    "n": "Brookfield Corporation Ltd. Class A Limited Voting Shares"
   },
   {
     "s": "BNAI",
@@ -3455,10 +3443,6 @@ const TICKER_DATA = [
   {
     "s": "BNS",
     "n": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares"
-  },
-  {
-    "s": "BNT",
-    "n": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares"
   },
   {
     "s": "BNTC",
@@ -4413,10 +4397,6 @@ const TICKER_DATA = [
     "n": "Cheche Group Inc. - Class A Ordinary Shares"
   },
   {
-    "s": "CCHH",
-    "n": "CCH Holdings Ltd - Class A Ordinary Shares"
-  },
-  {
     "s": "CCI",
     "n": "Crown Castle Inc. Common Stock"
   },
@@ -4519,10 +4499,6 @@ const TICKER_DATA = [
   {
     "s": "CDRO",
     "n": "Codere Online Luxembourg, S.A. - Ordinary Shares"
-  },
-  {
-    "s": "CDROW",
-    "n": "Codere Online Luxembourg, S.A. - Warrants"
   },
   {
     "s": "CDT",
@@ -4935,10 +4911,6 @@ const TICKER_DATA = [
   {
     "s": "CING",
     "n": "Cingulate Inc. - Common Stock"
-  },
-  {
-    "s": "CINGW",
-    "n": "Cingulate Inc. - Warrants"
   },
   {
     "s": "CINT",
@@ -5731,10 +5703,6 @@ const TICKER_DATA = [
   {
     "s": "CRMN",
     "n": "Skyline Builders Group Holding Limited - Class A Ordinary Shares"
-  },
-  {
-    "s": "CRMT",
-    "n": "America's Car-Mart, Inc. - Common Stock"
   },
   {
     "s": "CRNC",
@@ -6881,10 +6849,6 @@ const TICKER_DATA = [
     "n": "Design Therapeutics, Inc. - Common Stock"
   },
   {
-    "s": "DSGR",
-    "n": "Distribution Solutions Group, Inc. - Common Stock"
-  },
-  {
     "s": "DSGX",
     "n": "The Descartes Systems Group Inc. - Common Stock"
   },
@@ -7318,7 +7282,7 @@ const TICKER_DATA = [
   },
   {
     "s": "EHGO",
-    "n": "Eshallgo Inc. - Class A Ordinary Shares"
+    "n": "Eshallgo International Inc - Class A Ordinary Shares"
   },
   {
     "s": "EHLD",
@@ -7415,6 +7379,10 @@ const TICKER_DATA = [
   {
     "s": "ELPW",
     "n": "Elong Power Holding Limited - Class A Ordinary Shares"
+  },
+  {
+    "s": "ELRY",
+    "n": "Elroy Air, Inc. - Common Stock"
   },
   {
     "s": "ELS",
@@ -7958,7 +7926,7 @@ const TICKER_DATA = [
   },
   {
     "s": "EVRL",
-    "n": "Everli Global Holdings - Class A Ordinary Shares"
+    "n": "Everli Global Holdings - Class A Common Stock"
   },
   {
     "s": "EVTC",
@@ -8145,6 +8113,10 @@ const TICKER_DATA = [
     "n": "FibroBiologics, Inc. - Common Stock"
   },
   {
+    "s": "FBLLU",
+    "n": "Football Manager SPAC Inc. - Units"
+  },
+  {
     "s": "FBNC",
     "n": "First Bancorp - Common Stock"
   },
@@ -8267,6 +8239,10 @@ const TICKER_DATA = [
   {
     "s": "FDSB",
     "n": "Fifth District Bancorp, Inc. - Common Stock"
+  },
+  {
+    "s": "FDVS",
+    "n": "Foodverse Holding Limited - Class A Ordinary Shares"
   },
   {
     "s": "FDX",
@@ -9857,10 +9833,6 @@ const TICKER_DATA = [
     "n": "Graphic Packaging Holding Company"
   },
   {
-    "s": "GPMT",
-    "n": "Granite Point Mortgage Trust Inc. Common Stock"
-  },
-  {
     "s": "GPN",
     "n": "Global Payments Inc. Common Stock"
   },
@@ -11017,10 +10989,6 @@ const TICKER_DATA = [
     "n": "Bright Horizon Energy Corporation Common Stock"
   },
   {
-    "s": "HZO",
-    "n": "MarineMax, Inc.  (FL) Common Stock"
-  },
-  {
     "s": "IA",
     "n": "Innovative Solutions and Support, Inc. - Common Stock"
   },
@@ -11745,14 +11713,6 @@ const TICKER_DATA = [
     "n": "IperionX Limited - American Depositary Share"
   },
   {
-    "s": "IPXG",
-    "n": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares"
-  },
-  {
-    "s": "IPXGU",
-    "n": "Inection Point Acquisition Corp. VII  - Unit"
-  },
-  {
     "s": "IQ",
     "n": "iQIYI, Inc. - American Depositary Shares"
   },
@@ -12323,10 +12283,6 @@ const TICKER_DATA = [
   {
     "s": "KC",
     "n": "Kingsoft Cloud Holdings Limited - American Depositary Shares"
-  },
-  {
-    "s": "KCAC-W",
-    "n": "Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50"
   },
   {
     "s": "KCHV",
@@ -15065,10 +15021,6 @@ const TICKER_DATA = [
     "n": "Myriad Genetics, Inc. - Common Stock"
   },
   {
-    "s": "MYND",
-    "n": "Mynd.ai, Inc. American Depositary Shares"
-  },
-  {
     "s": "MYO",
     "n": "Myomo Inc. Common Stock"
   },
@@ -15454,7 +15406,7 @@ const TICKER_DATA = [
   },
   {
     "s": "NG",
-    "n": "Novagold Resources Inc."
+    "n": "NovaGold Corp Voting Common Stock"
   },
   {
     "s": "NGEN",
@@ -15591,6 +15543,10 @@ const TICKER_DATA = [
   {
     "s": "NLOP",
     "n": "Net Lease Office Properties Common Shares of Beneficial Interest"
+  },
+  {
+    "s": "NLST",
+    "n": "Netlist, Inc. - Common Stock"
   },
   {
     "s": "NLY",
@@ -15917,6 +15873,14 @@ const TICKER_DATA = [
     "n": "NETGEAR, Inc. - Common Stock"
   },
   {
+    "s": "NTH",
+    "n": "Nth Cycle Holdings, Inc. Common Stock"
+  },
+  {
+    "s": "NTH-W",
+    "n": "Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50"
+  },
+  {
     "s": "NTHI",
     "n": "NeOnc Technologies Holdings, Inc. - Common Stock"
   },
@@ -16050,7 +16014,7 @@ const TICKER_DATA = [
   },
   {
     "s": "NVGS",
-    "n": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)"
+    "n": "Navigator Gas plc Ordinary Shares"
   },
   {
     "s": "NVMI",
@@ -16678,7 +16642,7 @@ const TICKER_DATA = [
   },
   {
     "s": "OPHI",
-    "n": "CollPlant Biotechnologies Ltd. - Ordinary Shares"
+    "n": "OptiPhi Computing Ltd. - Ordinary Shares"
   },
   {
     "s": "OPI",
@@ -16698,7 +16662,7 @@ const TICKER_DATA = [
   },
   {
     "s": "OPRA",
-    "n": "Opera Limited - American Depositary Shares"
+    "n": "Opera Limited - Ordinary Shares"
   },
   {
     "s": "OPRT",
@@ -16953,10 +16917,6 @@ const TICKER_DATA = [
     "n": "Oxford Lane Capital Corp. - 6.75% Notes due 2031"
   },
   {
-    "s": "OXLCZ",
-    "n": "Oxford Lane Capital Corp. - 5.00% Notes due 2027"
-  },
-  {
     "s": "OXM",
     "n": "Oxford Industries, Inc. Common Stock"
   },
@@ -17209,10 +17169,6 @@ const TICKER_DATA = [
     "n": "Pitney Bowes Inc. Common Stock"
   },
   {
-    "s": "PBK",
-    "n": "PowerBank Corporation - Common Stock"
-  },
-  {
     "s": "PBLS",
     "n": "Parabilis Medicines, Inc. - Common Stock"
   },
@@ -17226,7 +17182,7 @@ const TICKER_DATA = [
   },
   {
     "s": "PBT",
-    "n": "Permian Basin Royalty Trust Common Stock"
+    "n": "PBT Land and Minerals, Inc. Class A Common Stock"
   },
   {
     "s": "PBYI",
@@ -17933,6 +17889,10 @@ const TICKER_DATA = [
     "n": "Post Holdings, Inc. Common Stock"
   },
   {
+    "s": "POWB",
+    "n": "PowerBank Corporation - Common Stock"
+  },
+  {
     "s": "POWI",
     "n": "Power Integrations, Inc. - Common Stock"
   },
@@ -18187,10 +18147,6 @@ const TICKER_DATA = [
   {
     "s": "PSN",
     "n": "Parsons Corporation Common Stock"
-  },
-  {
-    "s": "PSNL",
-    "n": "Personalis, Inc. - Common Stock"
   },
   {
     "s": "PSNY",
@@ -18575,6 +18531,10 @@ const TICKER_DATA = [
   {
     "s": "RACE",
     "n": "Ferrari N.V. Common Shares"
+  },
+  {
+    "s": "RACV",
+    "n": "Research Alliance Corporation V - Ordinary Shares"
   },
   {
     "s": "RADX",
@@ -20305,10 +20265,6 @@ const TICKER_DATA = [
     "n": "SiriusXM Holdings Inc. - Common Stock"
   },
   {
-    "s": "SITC",
-    "n": "SITE Centers Corp. Common Stock"
-  },
-  {
     "s": "SITE",
     "n": "SiteOne Landscape Supply, Inc. Common Stock"
   },
@@ -20415,10 +20371,6 @@ const TICKER_DATA = [
   {
     "s": "SLDP",
     "n": "Solid Power, Inc. - Class A Common Stock"
-  },
-  {
-    "s": "SLE",
-    "n": "Super League Enterprise, Inc. - Common Stock"
   },
   {
     "s": "SLF",
@@ -21077,10 +21029,6 @@ const TICKER_DATA = [
     "n": "SSR Mining Inc. - Common Stock"
   },
   {
-    "s": "SST",
-    "n": "System1, Inc. Class A Common Stock"
-  },
-  {
     "s": "SSTK",
     "n": "Shutterstock, Inc. Common Stock"
   },
@@ -21299,6 +21247,10 @@ const TICKER_DATA = [
   {
     "s": "SUNS",
     "n": "Sunrise Realty Trust, Inc. - Common Stock"
+  },
+  {
+    "s": "SUPA",
+    "n": "Superplanet, Inc. - Common Stock"
   },
   {
     "s": "SUPN",
@@ -21763,10 +21715,6 @@ const TICKER_DATA = [
   {
     "s": "TEAM",
     "n": "Atlassian Corporation  - Class A Common Stock"
-  },
-  {
-    "s": "TECH",
-    "n": "Bio-Techne Corp - Common Stock"
   },
   {
     "s": "TECK",
@@ -23183,14 +23131,6 @@ const TICKER_DATA = [
   {
     "s": "VAI",
     "n": "Valor Energy Incorporated - Common Stock"
-  },
-  {
-    "s": "VAL",
-    "n": "Valaris Limited Common Shares"
-  },
-  {
-    "s": "VAL-W",
-    "n": "Valaris Limited Warrants"
   },
   {
     "s": "VALE",
