@@ -613,18 +613,6 @@ const TICKER_DATA = [
     "n": "American Financial Group, Inc. 4.500% Subordinated Debentures due 2060"
   },
   {
-    "s": "AFJK",
-    "n": "Aimei Health Technology Co., Ltd - Ordinary Share"
-  },
-  {
-    "s": "AFJKR",
-    "n": "Aimei Health Technology Co., Ltd - Right"
-  },
-  {
-    "s": "AFJKU",
-    "n": "Aimei Health Technology Co., Ltd - Unit"
-  },
-  {
     "s": "AFL",
     "n": "AFLAC Incorporated Common Stock"
   },
@@ -1011,18 +999,6 @@ const TICKER_DATA = [
   {
     "s": "ALHC",
     "n": "Alignment Healthcare, Inc. - Common Stock"
-  },
-  {
-    "s": "ALIS",
-    "n": "Calisa Acquisition Corp - Ordinary shares"
-  },
-  {
-    "s": "ALISR",
-    "n": "Calisa Acquisition Corp - Right"
-  },
-  {
-    "s": "ALISU",
-    "n": "Calisa Acquisition Corp - Units"
   },
   {
     "s": "ALIT",
@@ -1473,6 +1449,10 @@ const TICKER_DATA = [
     "n": "Annovis Bio, Inc. Common Stock"
   },
   {
+    "s": "AOMC",
+    "n": "American Ocean Minerals Corporation - Common Stock"
+  },
+  {
     "s": "AON",
     "n": "Aon plc Class A Ordinary Shares (Ireland)"
   },
@@ -1919,18 +1899,6 @@ const TICKER_DATA = [
   {
     "s": "ASO",
     "n": "Academy Sports and Outdoors, Inc. - Common Stock"
-  },
-  {
-    "s": "ASPC",
-    "n": "A SPAC III Acquisition Corp. - Class A Ordinary Shares"
-  },
-  {
-    "s": "ASPCR",
-    "n": "A SPAC III Acquisition Corp. - Right"
-  },
-  {
-    "s": "ASPCU",
-    "n": "A SPAC III Acquisition Corp. - Unit"
   },
   {
     "s": "ASPE",
@@ -2897,10 +2865,6 @@ const TICKER_DATA = [
     "n": "Bread Financial Holdings, Inc. Common Stock"
   },
   {
-    "s": "BFLR",
-    "n": "BlueFlare, Inc. - Common Stock"
-  },
-  {
     "s": "BFLY",
     "n": "Butterfly Network, Inc. Class A Common Stock"
   },
@@ -2987,6 +2951,10 @@ const TICKER_DATA = [
   {
     "s": "BH-A",
     "n": "Biglari Holdings Inc. Class A Common Stock"
+  },
+  {
+    "s": "BHAI",
+    "n": "BHAV Acquisition Corp II - Class A Ordinary Shares"
   },
   {
     "s": "BHAIU",
@@ -3266,7 +3234,7 @@ const TICKER_DATA = [
   },
   {
     "s": "BLNK",
-    "n": "Blink Charging Co. - Common Stock"
+    "n": "Blink Energy Co. - Common Stock"
   },
   {
     "s": "BLRK",
@@ -3883,10 +3851,6 @@ const TICKER_DATA = [
   {
     "s": "BURL",
     "n": "Burlington Stores, Inc. Common Stock"
-  },
-  {
-    "s": "BURU",
-    "n": "Nuburu, Inc. Common Stock"
   },
   {
     "s": "BUSE",
@@ -6869,10 +6833,6 @@ const TICKER_DATA = [
     "n": "Diana Shipping inc. common stock"
   },
   {
-    "s": "DSX-W",
-    "n": "Diana Shipping inc. Warrants"
-  },
-  {
     "s": "DSY",
     "n": "Big Tree Cloud Holdings Limited - Class A Ordinary Shares"
   },
@@ -8949,10 +8909,6 @@ const TICKER_DATA = [
     "n": "Forefront Tech Holdings Acquisition Corp - Unit"
   },
   {
-    "s": "FTHM",
-    "n": "Fathom Holdings Inc. - Common Stock"
-  },
-  {
     "s": "FTI",
     "n": "TechnipFMC plc Ordinary Share"
   },
@@ -10147,6 +10103,10 @@ const TICKER_DATA = [
   {
     "s": "GVA",
     "n": "Granite Construction Incorporated Common Stock"
+  },
+  {
+    "s": "GVAI",
+    "n": "Goodvision AI Holding Limited - Class A Ordinary shares"
   },
   {
     "s": "GVH",
@@ -11585,10 +11545,6 @@ const TICKER_DATA = [
     "n": "Inuvo, Inc."
   },
   {
-    "s": "INV",
-    "n": "Innventure, Inc. - Common Stock"
-  },
-  {
     "s": "INVA",
     "n": "Innoviva, Inc. - Common Stock"
   },
@@ -11969,16 +11925,8 @@ const TICKER_DATA = [
     "n": "Janux Therapeutics, Inc. - Common Stock"
   },
   {
-    "s": "JATT",
-    "n": "JATT II Acquisition Corp - Ordinary Shares"
-  },
-  {
     "s": "JAZZ",
     "n": "Jazz Pharmaceuticals plc - Ordinary Shares"
-  },
-  {
-    "s": "JBDI",
-    "n": "JBDI Holdings Limited - Class A Ordinary Shares"
   },
   {
     "s": "JBGS",
@@ -12642,7 +12590,7 @@ const TICKER_DATA = [
   },
   {
     "s": "KRSA",
-    "n": "Korsana Biosciences, Inc. - Common Stock"
+    "n": "Korsana Biosciences, Inc. - Ordinary Shares"
   },
   {
     "s": "KRSP",
@@ -12759,10 +12707,6 @@ const TICKER_DATA = [
   {
     "s": "L",
     "n": "Loews Corporation Common Stock"
-  },
-  {
-    "s": "LAB",
-    "n": "Standard BioTools Inc. - Common Stock"
   },
   {
     "s": "LABT",
@@ -15021,6 +14965,10 @@ const TICKER_DATA = [
     "n": "Myriad Genetics, Inc. - Common Stock"
   },
   {
+    "s": "MYND",
+    "n": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares"
+  },
+  {
     "s": "MYO",
     "n": "Myomo Inc. Common Stock"
   },
@@ -15071,6 +15019,10 @@ const TICKER_DATA = [
   {
     "s": "NABL",
     "n": "N-able, Inc. Common Stock"
+  },
+  {
+    "s": "NACB",
+    "n": "National Capital Bancorp, Inc. - Common Stock"
   },
   {
     "s": "NAGE",
@@ -16521,20 +16473,16 @@ const TICKER_DATA = [
     "n": "Omeros Corporation - Common Stock"
   },
   {
-    "s": "OMEX",
-    "n": "Odyssey Marine Exploration, Inc. - Common Stock"
-  },
-  {
     "s": "OMF",
     "n": "OneMain Holdings, Inc. Common Stock"
   },
   {
-    "s": "OMH",
-    "n": "Ohmyhome Limited - Class A Ordinary Shares"
-  },
-  {
     "s": "OMSE",
     "n": "OMS Energy Technologies Inc. - Ordinary Shares"
+  },
+  {
+    "s": "OMSW",
+    "n": "Ohmyswift Limited - Class A Ordinary Shares"
   },
   {
     "s": "ON",
@@ -18785,10 +18733,6 @@ const TICKER_DATA = [
     "n": "Chicago Atlantic Real Estate Finance, Inc. - Common Stock"
   },
   {
-    "s": "REFR",
-    "n": "Research Frontiers Incorporated - Common Stock"
-  },
-  {
     "s": "REG",
     "n": "Regency Centers Corporation - Common Stock"
   },
@@ -19007,6 +18951,10 @@ const TICKER_DATA = [
   {
     "s": "RITM",
     "n": "Rithm Capital Corp. Common Stock"
+  },
+  {
+    "s": "RITR",
+    "n": "Reitar Logtech Holdings Limited - Class A Ordinary Shares"
   },
   {
     "s": "RIVN",
@@ -19257,10 +19205,6 @@ const TICKER_DATA = [
     "n": "Republic Power Group Limited - Class A Ordinary Shares"
   },
   {
-    "s": "RPID",
-    "n": "Rapid Micro Biosystems, Inc. - Class A Common Stock"
-  },
-  {
     "s": "RPM",
     "n": "RPM International Inc. Common Stock"
   },
@@ -19482,7 +19426,7 @@ const TICKER_DATA = [
   },
   {
     "s": "RYET",
-    "n": "Ruanyun Edai Technology Inc. - Ordinary shares"
+    "n": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares"
   },
   {
     "s": "RYM",
@@ -20467,6 +20411,10 @@ const TICKER_DATA = [
   {
     "s": "SMCI",
     "n": "Super Micro Computer, Inc. - Common Stock"
+  },
+  {
+    "s": "SMDS",
+    "n": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares"
   },
   {
     "s": "SMFG",
@@ -21809,14 +21757,6 @@ const TICKER_DATA = [
     "n": "Tecogen Inc. Common Stock"
   },
   {
-    "s": "TGHL",
-    "n": "The GrowHub Limited - Class A Ordinary Shares"
-  },
-  {
-    "s": "TGL",
-    "n": "Treasure Global Inc. - Common Stock"
-  },
-  {
     "s": "TGLS",
     "n": "Tecnoglass Holdings Inc. Common Stock"
   },
@@ -22011,6 +21951,10 @@ const TICKER_DATA = [
   {
     "s": "TLSI",
     "n": "TriSalus Life Sciences, Inc. - Common Stock"
+  },
+  {
+    "s": "TLWR",
+    "n": "Talawar Tx Inc. - Common stock"
   },
   {
     "s": "TLX",
@@ -22317,6 +22261,10 @@ const TICKER_DATA = [
     "n": "TripAdvisor, Inc. - Common Stock"
   },
   {
+    "s": "TRLN",
+    "n": "Treeline Biosciences, Inc.  - Common Stock"
+  },
+  {
     "s": "TRLV",
     "n": "Trulieve Cannabis Corp. Subordinate Voting Shares"
   },
@@ -22447,6 +22395,10 @@ const TICKER_DATA = [
   {
     "s": "TSEM",
     "n": "Tower Semiconductor Ltd. - Ordinary Shares"
+  },
+  {
+    "s": "TSGB",
+    "n": "Treasure Global Inc. - Common Stock"
   },
   {
     "s": "TSHA",
@@ -24943,6 +24895,10 @@ const TICKER_DATA = [
   {
     "s": "ZYME",
     "n": "Zymeworks Inc. - Common Stock"
+  },
+  {
+    "s": "ZYMX",
+    "n": "JBDI Holdings Limited - Class A Ordinary Shares"
   },
   {
     "s": "ZYN",
