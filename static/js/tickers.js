@@ -85,6 +85,10 @@ const TICKER_DATA = [
     "n": "Aardvark Therapeutics, Inc. - Common Stock"
   },
   {
+    "s": "AASE",
+    "n": "Agassi Sports Entertainment Corp. - Common stock"
+  },
+  {
     "s": "AAT",
     "n": "American Assets Trust, Inc. Common Stock"
   },
@@ -2245,6 +2249,10 @@ const TICKER_DATA = [
     "n": "Anteris Technologies Global Corp. - Common Stock"
   },
   {
+    "s": "AVRX",
+    "n": "Avere Therapeutics, Inc. - Common Stock"
+  },
+  {
     "s": "AVT",
     "n": "Avnet, Inc. - Common Stock"
   },
@@ -2359,10 +2367,6 @@ const TICKER_DATA = [
   {
     "s": "AYI",
     "n": "Acuity Inc. Common Stock"
-  },
-  {
-    "s": "AYTU",
-    "n": "Aytu BioPharma, Inc.  - Common Stock"
   },
   {
     "s": "AZ",
@@ -3634,7 +3638,7 @@ const TICKER_DATA = [
   },
   {
     "s": "BRSL",
-    "n": "Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares"
+    "n": "Brightstar Lottery PLC "
   },
   {
     "s": "BRSP",
@@ -6777,10 +6781,6 @@ const TICKER_DATA = [
     "n": "DarkHorse Technologies Inc. - Common Shares"
   },
   {
-    "s": "DRMA",
-    "n": "Dermata Therapeutics, Inc. - Common Stock"
-  },
-  {
     "s": "DRS",
     "n": "Leonardo DRS, Inc. - Common Stock"
   },
@@ -8073,8 +8073,16 @@ const TICKER_DATA = [
     "n": "FibroBiologics, Inc. - Common Stock"
   },
   {
+    "s": "FBLL",
+    "n": "Football Manager SPAC Inc. - Class A ordinary shares"
+  },
+  {
     "s": "FBLLU",
     "n": "Football Manager SPAC Inc. - Units"
+  },
+  {
+    "s": "FBLLW",
+    "n": "Football Manager SPAC Inc. - Warrants"
   },
   {
     "s": "FBNC",
@@ -8287,6 +8295,10 @@ const TICKER_DATA = [
   {
     "s": "FFIV",
     "n": "F5, Inc. - Common Stock"
+  },
+  {
+    "s": "FFM",
+    "n": "Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares"
   },
   {
     "s": "FFR",
@@ -8587,6 +8599,10 @@ const TICKER_DATA = [
   {
     "s": "FMNB",
     "n": "Farmers National Banc Corp. - Common Stock"
+  },
+  {
+    "s": "FMND",
+    "n": "Formind Group Inc. - Class A Ordinary Shares"
   },
   {
     "s": "FMS",
@@ -8955,10 +8971,6 @@ const TICKER_DATA = [
   {
     "s": "FUL",
     "n": "H. B. Fuller Company Common Stock"
-  },
-  {
-    "s": "FULC",
-    "n": "Fulcrum Therapeutics, Inc. - Common Stock"
   },
   {
     "s": "FULT",
@@ -11705,10 +11717,6 @@ const TICKER_DATA = [
     "n": "Opus Genetics, Inc. - Common Stock"
   },
   {
-    "s": "IRDM",
-    "n": "Iridium Communications Inc - Common Stock"
-  },
-  {
     "s": "IREN",
     "n": "IREN Limited - Ordinary Shares"
   },
@@ -11897,14 +11905,6 @@ const TICKER_DATA = [
     "n": "Jack In The Box Inc. - Common Stock"
   },
   {
-    "s": "JACS",
-    "n": "Jackson Acquisition Company II Class A Ordinary Shares"
-  },
-  {
-    "s": "JACS-U",
-    "n": "Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share"
-  },
-  {
     "s": "JAGU",
     "n": "Jaguar Uranium Corp. Class A Common Shares"
   },
@@ -12002,7 +12002,7 @@ const TICKER_DATA = [
   },
   {
     "s": "JEM",
-    "n": "707 Cayman Holdings Limited - Ordinary Shares"
+    "n": "707 Cayman Holdings Limited - Class A Ordinary Shares"
   },
   {
     "s": "JENA",
@@ -12529,18 +12529,6 @@ const TICKER_DATA = [
     "n": "Kroger Company (The) Common Stock"
   },
   {
-    "s": "KRAQ",
-    "n": "KRAKacquisition Corp - Class A Ordinary Shares"
-  },
-  {
-    "s": "KRAQU",
-    "n": "KRAKacquisition Corp - Unit"
-  },
-  {
-    "s": "KRAQW",
-    "n": "KRAKacquisition Corp - Warrants"
-  },
-  {
     "s": "KRC",
     "n": "Kilroy Realty Corporation Common Stock"
   },
@@ -12759,6 +12747,10 @@ const TICKER_DATA = [
   {
     "s": "LARK",
     "n": "Landmark Bancorp Inc. - Common Stock"
+  },
+  {
+    "s": "LARSU",
+    "n": "Laris Growth Acquisition Corp. - Units"
   },
   {
     "s": "LASE",
@@ -13123,6 +13115,10 @@ const TICKER_DATA = [
   {
     "s": "LIQT",
     "n": "LiqTech International, Inc. - Common Stock"
+  },
+  {
+    "s": "LIS",
+    "n": "LIS Technologies Inc. - Common Stock"
   },
   {
     "s": "LITB",
@@ -15805,6 +15801,18 @@ const TICKER_DATA = [
     "n": "NetApp, Inc. - Common Stock"
   },
   {
+    "s": "NTAQ",
+    "n": "KRAKacquisition Corp - Class A Ordinary Shares"
+  },
+  {
+    "s": "NTAQU",
+    "n": "KRAKacquisition Corp - Unit"
+  },
+  {
+    "s": "NTAQW",
+    "n": "KRAKacquisition Corp - Warrants"
+  },
+  {
     "s": "NTB",
     "n": "Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares"
   },
@@ -16121,10 +16129,6 @@ const TICKER_DATA = [
     "n": "Nextpower Inc. - Common Stock"
   },
   {
-    "s": "NXTC",
-    "n": "NextCure, Inc. - Common Stock"
-  },
-  {
     "s": "NXTS",
     "n": "Nexentis Technologies Inc. - Common Stock"
   },
@@ -16343,10 +16347,6 @@ const TICKER_DATA = [
   {
     "s": "OGI",
     "n": "Organigram Global Inc. - Common Shares"
-  },
-  {
-    "s": "OGN",
-    "n": "Organon & Co. Common Stock "
   },
   {
     "s": "OGS",
@@ -19425,10 +19425,6 @@ const TICKER_DATA = [
     "n": "Ryde Group Ltd. Class A Ordinary Shares"
   },
   {
-    "s": "RYET",
-    "n": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares"
-  },
-  {
     "s": "RYM",
     "n": "RYTHM, Inc. - Common Stock"
   },
@@ -20385,6 +20381,10 @@ const TICKER_DATA = [
     "n": "Solaris Resources Inc. Common Shares"
   },
   {
+    "s": "SLTE",
+    "n": "Slate Medicines, Inc. - Common Stock"
+  },
+  {
     "s": "SLVM",
     "n": "Sylvamo Corporation Common Stock"
   },
@@ -21017,10 +21017,6 @@ const TICKER_DATA = [
     "n": "STERIS plc (Ireland) Ordinary Shares"
   },
   {
-    "s": "STEM",
-    "n": "Stem, Inc. Class A Common Stock"
-  },
-  {
     "s": "STEP",
     "n": "StepStone Group Inc. - Class A Common Stock"
   },
@@ -21386,7 +21382,7 @@ const TICKER_DATA = [
   },
   {
     "s": "SYY",
-    "n": "Sysco Corporation Common Stock"
+    "n": "Sysco Holdings Corporation Common Stock"
   },
   {
     "s": "SZZL",
@@ -22009,10 +22005,6 @@ const TICKER_DATA = [
     "n": "Teamshares Inc. - Common Stock"
   },
   {
-    "s": "TMSWW",
-    "n": "Teamshares Inc. - Warrants"
-  },
-  {
     "s": "TMTS",
     "n": "Spartacus Acquisition Corp. II - Class A Ordinary Shares"
   },
@@ -22247,10 +22239,6 @@ const TICKER_DATA = [
   {
     "s": "TRI",
     "n": "Thomson Reuters Corp - Common Shares"
-  },
-  {
-    "s": "TRIB",
-    "n": "Trinity Biotech plc - American Depositary Shares"
   },
   {
     "s": "TRIN",
@@ -23899,10 +23887,6 @@ const TICKER_DATA = [
   {
     "s": "WHD",
     "n": "Cactus, Inc. Class A Common Stock"
-  },
-  {
-    "s": "WHFCL",
-    "n": "WhiteHorse Finance, Inc. - 7.875% Notes due 2028"
   },
   {
     "s": "WHG",
